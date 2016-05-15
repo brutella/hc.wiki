@@ -1,8 +1,8 @@
-1. <a href="#hc">What Is HomeControl?</a>
-2. <a href="#homekit">What Is HomeKit?</a>
-3. <a href="#hap">What Is HAP?</a>
-4. <a href="#usecase">What can I do with HomeControl?</a>
-4. <a href="#users">Who uses HomeControl?</a>
+1. <a href="#user-content-what-is-homecontrol">What Is HomeControl?</a>
+2. <a href="#user-content-what-is-homekit">What Is HomeKit?</a>
+3. <a href="#user-content-what-is-hap">What Is HAP?</a>
+4. <a href="#user-content-what-can-i-do-with-homecontrol">What can I do with HomeControl?</a>
+4. <a href="#user-content-who-uses-homecontrol">Who uses HomeControl?</a>
 
 <h1 id="hc">What Is HomeControl?</h1>
 
